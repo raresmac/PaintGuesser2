@@ -1,6 +1,6 @@
 \# Privacy Policy for PaintGuesser 2
 
-\*\*Last updated:\*\* October 26, 2026
+\*\*Last updated:\*\* November 14, 2026
 
 NamelessRose ("we", "our", or "us") built \*\*PaintGuesser 2\*\* as an ad-supported and in-app purchase supported mobile game. This service is provided by NamelessRose and is intended for use as is.
 
@@ -27,6 +27,7 @@ The game integrates third-party services that may collect information according 
   \* \[AdMob & Google Policies\](https\://policies.google.com/technologies/ads)  
 \* \*\*Google Play In-App Billing:\*\* Processes purchases for in-game items (coins, ad removal, pass). All payment transactions are handled entirely by Google Play. We never receive or store your financial details, credit card numbers, or billing addresses.  
   \* \[Google Play Terms of Service\](https\://play.google.com/about/play-terms/)
+\* \*\*Cloudflare R2 (Jukebox Audio &amp; Cover Streaming):\*\* Classical music tracks and cover art in the Jukebox are streamed on-demand over HTTPS from Cloudflare R2. Only standard network request data required to deliver the media is processed; we do not collect or store personal data through this service.
 
 \#\#\# B. Local Game Data and Cloud Saves  
 \* \*\*Local Storage:\*\* Your gameplay progress (unlocked paintings, cleared chapters, high scores, coin balance, and themes) is stored locally on your device (\`user://paintguesser\_save.json\`).  
@@ -65,5 +66,5 @@ We may update our Privacy Policy from time to time. You are advised to review th
 If you have any questions or suggestions regarding our Privacy Policy, please contact us at:
 
 \* \*\*Developer:\*\* NamelessRose  
-\* \*\*Contact Email:\*\* \[rares.mac03@gmail.com
+\* \*\*Contact Email:\*\* rares.mac03@gmail.com
 
